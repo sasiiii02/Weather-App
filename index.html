@@ -7,6 +7,7 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <img src="images/clouds.png" id="mode-icon">
     <div class="card">
       <div class="search">
         <div class="error">
@@ -38,6 +39,15 @@
       </div>
     </div>
     <script>
+        var icon =document.getElementById("mode-icon");
+        icon.onclick = function(){
+            document.body.classList.toggle("dark-theme");
+            if(document.body.classList.contains("dark-theme")){
+                icon.src="images/sun.png";
+            }else{
+                icon.src="images/clouds.png";
+            }
+        }
       const apiKey = "2d7471ce2b4227e0e57c09cd312fd127";
       const apiUrl =
         "https://api.openweathermap.org/data/2.5/weather?units=metric&q=";

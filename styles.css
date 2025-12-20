@@ -4,14 +4,36 @@
   font-family: "Poppins", sans-serif;
   box-sizing: border-box;
 }
+:root {
+  --bg-color: #222;
+  --card-bg: linear-gradient(135deg, #00feba, #5b548a);
+  --text-color: #fff;
+  --input-bg: #ebfffc;
+
+}
+
+.dark-theme{
+  --bg-color: #ebfffc;
+  --card-bg: linear-gradient(135deg, #5010da, #726f82);
+  --text-color: #050505;
+  --input-bg: #070707;
+}
+
 body {
-  background: #222;
+  background: var(--bg-color);
+}
+#mode-icon {
+  width: 40px;
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  cursor: pointer;
 }
 .card {
   width: 90%;
   max-width: 450px;
-  background: linear-gradient(135deg, #00feba, #5b548a);
-  color: #fff;
+  background: var(--card-bg);
+  color: var(--text-color);
   margin: 100px auto 0;
   border-radius: 20px;
   padding: 30px 25px;
@@ -39,7 +61,7 @@ body {
   border-radius: 50%;
   border: none;
   outline: none;
-  background: #ebfffc;
+  background: var(--input-bg);
   cursor: pointer;
 }
 .search button img {
